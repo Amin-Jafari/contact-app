@@ -1,0 +1,117 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.inputContainer {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.inputContainer input {
+  width: 845px;
+  padding: 15px 20px 15px 20px;
+  border: 2px solid #ddd;
+  border-radius: 25px;
+  font-size: 1rem;
+  transition: all 0.3s;
+  box-sizing: border-box;
+}
+
+.inputContainer input:focus {
+  outline: none;
+  border-color: #d666ea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.inputContainer span {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: #d466ea;
+}
+
+.container button {
+  background: #ff6b6b;
+  width: 200px;
+  color: #ffebee;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-left: 320px;
+  transition: all 0.1s ease-in-out;
+}
+
+.container button:hover {
+  color: #ff5252;
+  background: #f8dbe0;
+}
+
+.resultsContainer {
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.contactList {
+  margin-top: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.contactItem {
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+  background: #f9f9f9;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+.contactItem:hover {
+  background: #f0f0f0;
+}
+
+.noResults {
+  text-align: center;
+  color: #888;
+  padding: 40px 20px;
+  font-size: 16px;
+}
+
+@media (max-width: 500px) {
+  .container {
+    max-width: 100%;
+    padding: 10px;
+  }
+  
+  .inputContainer span {
+    font-size: 16px;
+  }
+  .inputContainer input {
+    padding: 8px 30px;
+   max-width: 100%;
+    font-size: 14px;
+  }
+  .resultsContainer {
+    max-height: 300px;
+  }
+  .contactItem {
+    padding: 10px;
+    font-size: 14px;
+  }
+  .noResults {
+    font-size: 14px;
+    padding: 20px 10px;
+  }
+  .container button {
+    margin: 20px  100px;
+  }
+}
